@@ -1,0 +1,13 @@
+# Save games and everything generated from them
+saves/
+past campaigns/
+output/
+recent_data
+*.v3
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/

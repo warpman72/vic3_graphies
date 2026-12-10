@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+matplotlib
+squarify
+imageio
+plotly
+kaleido
+opencv-python
+jupyter
